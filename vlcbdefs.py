@@ -178,9 +178,9 @@ OPC_ESTOP = const(0x06)    # Track stopped
 OPC_ARST = const(0x07)    # System reset
 OPC_RTOF = const(0x08)    # Request track off
 OPC_RTON = const(0x09)    # Request track on
-OPC_RESTP = const(0x0a)    # Request emergency stop all
-OPC_RSTAT = const(0x0c)    # Request node status
-OPC_QNN = const(0x0d)    # Query nodes
+OPC_RESTP = const(0x0A)    # Request emergency stop all
+OPC_RSTAT = const(0x0C)    # Request node status
+OPC_QNN = const(0x0D)    # Query nodes
 # 
 OPC_RQNP = const(0x10)    # Read node parameters
 OPC_RQMN = const(0x11)    # Request name of module type
@@ -199,7 +199,7 @@ OPC_EXTC = const(0x3F)    # Extended opcode
 OPC_RLOC = const(0x40)    # Request session for loco
 OPC_QCON = const(0x41)    # Query consist
 OPC_SNN = const(0x42)    # Set node number
-OPC_ALOC = const(0X43)    # Allocate loco (used to allocate to a shuttle in cancmd)
+OPC_ALOC = const(0x43)    # Allocate loco (used to allocate to a shuttle in cancmd)
 # 
 OPC_STMOD = const(0x44)    # Set Throttle mode
 OPC_PCON = const(0x45)    # Consist loco
@@ -303,8 +303,8 @@ OPC_FCLK = const(0xCF)    # Fast clock
 # 
 OPC_ACON2 = const(0xD0)    # On event with two data bytes
 OPC_ACOF2 = const(0xD1)    # Off event with two data bytes
-OPC_EVLRN = const(0xd2)    # Teach event
-OPC_EVANS = const(0xd3)    # Event variable read response in learn mode
+OPC_EVLRN = const(0xD2)    # Teach event
+OPC_EVANS = const(0xD3)    # Event variable read response in learn mode
 OPC_ARON2 = const(0xD4)    # Accessory on response
 OPC_AROF2 = const(0xD5)    # Accessory off response
 OPC_ASON2 = const(0xD8)    # Accessory short on with 2 data bytes

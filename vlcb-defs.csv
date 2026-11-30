@@ -172,9 +172,9 @@ CbusOpCodes,OPC_ESTOP,0x06,Track stopped
 CbusOpCodes,OPC_ARST,0x07,System reset
 CbusOpCodes,OPC_RTOF,0x08,Request track off
 CbusOpCodes,OPC_RTON,0x09,Request track on
-CbusOpCodes,OPC_RESTP,0x0a,Request emergency stop all
-CbusOpCodes,OPC_RSTAT,0x0c,Request node status
-CbusOpCodes,OPC_QNN,0x0d,Query nodes
+CbusOpCodes,OPC_RESTP,0x0A,Request emergency stop all
+CbusOpCodes,OPC_RSTAT,0x0C,Request node status
+CbusOpCodes,OPC_QNN,0x0D,Query nodes
 CbusOpCodes,,,
 CbusOpCodes,OPC_RQNP,0x10,Read node parameters
 CbusOpCodes,OPC_RQMN,0x11,Request name of module type
@@ -193,7 +193,7 @@ CbusOpCodes,,,
 CbusOpCodes,OPC_RLOC,0x40,Request session for loco
 CbusOpCodes,OPC_QCON,0x41,Query consist
 CbusOpCodes,OPC_SNN,0x42,Set node number
-CbusOpCodes,OPC_ALOC,0X43,Allocate loco (used to allocate to a shuttle in cancmd)
+CbusOpCodes,OPC_ALOC,0x43,Allocate loco (used to allocate to a shuttle in cancmd)
 CbusOpCodes,,,
 CbusOpCodes,OPC_STMOD,0x44,Set Throttle mode
 CbusOpCodes,OPC_PCON,0x45,Consist loco
@@ -297,8 +297,8 @@ CbusOpCodes,OPC_FCLK,0xCF,Fast clock
 CbusOpCodes,,,
 CbusOpCodes,OPC_ACON2,0xD0,On event with two data bytes
 CbusOpCodes,OPC_ACOF2,0xD1,Off event with two data bytes
-CbusOpCodes,OPC_EVLRN,0xd2,Teach event
-CbusOpCodes,OPC_EVANS,0xd3,Event variable read response in learn mode
+CbusOpCodes,OPC_EVLRN,0xD2,Teach event
+CbusOpCodes,OPC_EVANS,0xD3,Event variable read response in learn mode
 CbusOpCodes,OPC_ARON2,0xD4,Accessory on response
 CbusOpCodes,OPC_AROF2,0xD5,Accessory off response
 CbusOpCodes,OPC_ASON2,0xD8,Accessory short on with 2 data bytes

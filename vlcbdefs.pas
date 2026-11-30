@@ -181,9 +181,9 @@ const
  OPC_ARST	=  0x07;	// System reset
  OPC_RTOF	=  0x08;	// Request track off
  OPC_RTON	=  0x09;	// Request track on
- OPC_RESTP	=  0x0a;	// Request emergency stop all
- OPC_RSTAT	=  0x0c;	// Request node status
- OPC_QNN	=  0x0d;	// Query nodes
+ OPC_RESTP	=  0x0A;	// Request emergency stop all
+ OPC_RSTAT	=  0x0C;	// Request node status
+ OPC_QNN	=  0x0D;	// Query nodes
 // 
  OPC_RQNP	=  0x10;	// Read node parameters
  OPC_RQMN	=  0x11;	// Request name of module type
@@ -202,7 +202,7 @@ const
  OPC_RLOC	=  0x40;	// Request session for loco
  OPC_QCON	=  0x41;	// Query consist
  OPC_SNN	=  0x42;	// Set node number
- OPC_ALOC	=  0X43;	// Allocate loco (used to allocate to a shuttle in cancmd)
+ OPC_ALOC	=  0x43;	// Allocate loco (used to allocate to a shuttle in cancmd)
 // 
  OPC_STMOD	=  0x44;	// Set Throttle mode
  OPC_PCON	=  0x45;	// Consist loco
@@ -306,8 +306,8 @@ const
 // 
  OPC_ACON2	=  0xD0;	// On event with two data bytes
  OPC_ACOF2	=  0xD1;	// Off event with two data bytes
- OPC_EVLRN	=  0xd2;	// Teach event
- OPC_EVANS	=  0xd3;	// Event variable read response in learn mode
+ OPC_EVLRN	=  0xD2;	// Teach event
+ OPC_EVANS	=  0xD3;	// Event variable read response in learn mode
  OPC_ARON2	=  0xD4;	// Accessory on response
  OPC_AROF2	=  0xD5;	// Accessory off response
  OPC_ASON2	=  0xD8;	// Accessory short on with 2 data bytes
