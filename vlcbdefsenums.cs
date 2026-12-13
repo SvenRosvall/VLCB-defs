@@ -710,15 +710,15 @@ namespace Merg.Vlcb
 		/// <summary>
 		/// Request emergency stop all
 		/// </summary>
-		Restp = 0x0a,
+		Restp = 0x0A,
 		/// <summary>
 		/// Request node status
 		/// </summary>
-		Rstat = 0x0c,
+		Rstat = 0x0C,
 		/// <summary>
 		/// Query nodes
 		/// </summary>
-		Qnn = 0x0d,
+		Qnn = 0x0D,
 		/// <summary>
 		/// Read node parameters
 		/// </summary>
@@ -762,7 +762,7 @@ namespace Merg.Vlcb
 		/// <summary>
 		/// Allocate loco (used to allocate to a shuttle in cancmd)
 		/// </summary>
-		Aloc = 0X43,
+		Aloc = 0x43,
 		/// <summary>
 		/// Set Throttle mode
 		/// </summary>
@@ -1106,11 +1106,11 @@ namespace Merg.Vlcb
 		/// <summary>
 		/// Teach event
 		/// </summary>
-		Evlrn = 0xd2,
+		Evlrn = 0xD2,
 		/// <summary>
 		/// Event variable read response in learn mode
 		/// </summary>
-		Evans = 0xd3,
+		Evans = 0xD3,
 		/// <summary>
 		/// Accessory on response
 		/// </summary>

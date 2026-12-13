@@ -182,9 +182,9 @@ extern "C" {
 #define OPC_ARST	0x07	// System reset
 #define OPC_RTOF	0x08	// Request track off
 #define OPC_RTON	0x09	// Request track on
-#define OPC_RESTP	0x0a	// Request emergency stop all
-#define OPC_RSTAT	0x0c	// Request node status
-#define OPC_QNN	0x0d	// Query nodes
+#define OPC_RESTP	0x0A	// Request emergency stop all
+#define OPC_RSTAT	0x0C	// Request node status
+#define OPC_QNN	0x0D	// Query nodes
 // 
 #define OPC_RQNP	0x10	// Read node parameters
 #define OPC_RQMN	0x11	// Request name of module type
@@ -203,7 +203,7 @@ extern "C" {
 #define OPC_RLOC	0x40	// Request session for loco
 #define OPC_QCON	0x41	// Query consist
 #define OPC_SNN	0x42	// Set node number
-#define OPC_ALOC	0X43	// Allocate loco (used to allocate to a shuttle in cancmd)
+#define OPC_ALOC	0x43	// Allocate loco (used to allocate to a shuttle in cancmd)
 // 
 #define OPC_STMOD	0x44	// Set Throttle mode
 #define OPC_PCON	0x45	// Consist loco
@@ -307,8 +307,8 @@ extern "C" {
 // 
 #define OPC_ACON2	0xD0	// On event with two data bytes
 #define OPC_ACOF2	0xD1	// Off event with two data bytes
-#define OPC_EVLRN	0xd2	// Teach event
-#define OPC_EVANS	0xd3	// Event variable read response in learn mode
+#define OPC_EVLRN	0xD2	// Teach event
+#define OPC_EVANS	0xD3	// Event variable read response in learn mode
 #define OPC_ARON2	0xD4	// Accessory on response
 #define OPC_AROF2	0xD5	// Accessory off response
 #define OPC_ASON2	0xD8	// Accessory short on with 2 data bytes
